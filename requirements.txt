@@ -1,0 +1,15 @@
+# AI StudyMate — Python 3.11+
+# Core
+streamlit>=1.36
+pymupdf>=1.24
+chromadb>=0.5
+python-dotenv>=1.0
+
+# LLM client (OpenAI-compatible; swap for anthropic if needed)
+openai>=1.40
+
+# Local embedding option (only required if EMBEDDING_PROVIDER=local)
+sentence-transformers>=3.0
+
+# Testing
+pytest>=8.0

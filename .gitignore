@@ -1,0 +1,32 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Vector stores
+chroma/
+chroma_db/
+*.faiss
+vector_store/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+study_progress.db
+
+# Data & uploads
+data/
+uploads/
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
